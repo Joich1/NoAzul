@@ -11,7 +11,7 @@ Sistema web simples de controle financeiro pessoal para registro e acompanhament
 ## Funcionalidades
 
 * Cadastro e autenticação de usuários com controle de sessão
-* Registro de lançamentos financeiros (receitas e despesas) com valor, data, descrição e observações
+* Registro de lançamentos financeiros (receitas, despesas e transações) com valor, data, descrição e observações
 * Listagem de transações ordenadas por data
 
 ## Como executar
