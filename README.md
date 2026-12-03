@@ -1,4 +1,4 @@
-# NoAzul
+# NoAzul!
 
 Sistema web simples de controle financeiro pessoal para registro e acompanhamento de receitas e despesas.
 
